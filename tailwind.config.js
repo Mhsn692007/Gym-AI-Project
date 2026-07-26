@@ -8,8 +8,20 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        gym: {
+          black: "#0a0a0a",
+          dark: "#111111",
+          gray: "#1a1a1a",
+          "gray-light": "#2a2a2a",
+          red: "#DC2626",
+          "red-dark": "#B91C1C",
+          "red-light": "#EF4444",
+          white: "#F5F5F5",
+        },
+      },
+      fontFamily: {
+        heading: ["var(--font-geist-sans)", "sans-serif"],
+        body: ["var(--font-geist-sans)", "sans-serif"],
       },
     },
   },
