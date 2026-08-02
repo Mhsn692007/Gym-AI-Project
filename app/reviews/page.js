@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { supabase } from "@/lib/supabase";
+import PageHero from "@/components/PageHero";
 
 function StarRating({ rating, interactive = false, onChange }) {
   const [hovered, setHovered] = useState(0);
@@ -99,22 +100,12 @@ export default function ReviewsPage() {
 
   return (
     <>
-      <section className="pt-32 pb-20 bg-gym-black">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <span className="px-4 py-2 bg-gym-red/10 border border-gym-red/30 rounded-full text-gym-red text-sm font-medium tracking-wide uppercase">
-              Testimonials
-            </span>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mt-6 mb-6">
-              WHAT OUR <span className="text-gym-red">MEMBERS SAY</span>
-            </h1>
-            <p className="text-lg text-gym-white/60 leading-relaxed">
-              Real feedback from real members who have transformed their lives
-              at IronForge Gym.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        title="WHAT OUR MEMBERS"
+        highlight="SAY"
+        subtitle="Real feedback from real members who have transformed their lives at IronForge Gym."
+        backgroundImage="https://images.unsplash.com/photo-1517963879433-6ad2b056d712?w=1920&q=80"
+      />
 
       <section className="py-20 bg-gym-dark">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -146,7 +137,7 @@ export default function ReviewsPage() {
               {reviews.map((review) => (
                 <div
                   key={review.id}
-                  className="p-8 bg-gym-gray rounded-2xl border border-gym-gray-light/50 flex flex-col"
+                  className="group relative p-8 bg-gym-gray rounded-2xl border border-gym-white/10 border-t-2 border-t-gym-red/80 shadow-lg shadow-black/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-gym-red/20 flex flex-col"
                 >
                   <StarRating rating={review.rating} />
                   <p className="text-gym-white/60 text-sm leading-relaxed mt-4 mb-6 flex-1">

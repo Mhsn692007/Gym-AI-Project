@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import PageHero from "@/components/PageHero";
 
 const TABS = [
   {
@@ -246,35 +247,12 @@ export default function AiPlannerPage() {
 
   return (
     <>
-      <section className="pt-32 pb-20 bg-gym-black">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <span className="inline-flex items-center gap-2 px-4 py-2 bg-gym-red/10 border border-gym-red/30 rounded-full text-gym-red text-sm font-medium tracking-wide uppercase">
-              <svg
-                className="w-4 h-4"
-                fill="none"
-                stroke="currentColor"
-                viewBox="0 0 24 24"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                />
-              </svg>
-              AI Powered
-            </span>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mt-6 mb-6">
-              AI FITNESS <span className="text-gym-red">PLANNER</span>
-            </h1>
-            <p className="text-lg text-gym-white/60 leading-relaxed">
-              Tell us about yourself and your goals, and our AI will generate
-              a personalized workout plan just for you.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        title="AI FITNESS"
+        highlight="PLANNER"
+        subtitle="Tell us about yourself and your goals, and our AI will generate a personalized workout plan just for you."
+        backgroundImage="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=1920&q=80"
+      />
 
       <section className="py-20 bg-gym-dark">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">

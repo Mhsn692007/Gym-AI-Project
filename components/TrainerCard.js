@@ -8,8 +8,8 @@ export default function TrainerCard({
   image_url,
 }) {
   return (
-    <div className="group bg-gym-gray rounded-2xl border border-gym-gray-light/50 overflow-hidden hover:border-gym-red/50 transition-all duration-300 hover:-translate-y-1">
-      <div className="relative aspect-[4/3] bg-gradient-to-br from-gym-gray-light to-gym-dark flex items-center justify-center overflow-hidden">
+    <div className="group relative bg-gym-gray rounded-2xl border border-gym-white/10 border-t-2 border-t-gym-red/80 shadow-lg shadow-black/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-gym-red/20">
+      <div className="relative aspect-[4/3] bg-gradient-to-br from-gym-gray-light to-gym-dark flex items-center justify-center overflow-hidden rounded-t-2xl">
         {image_url ? (
           <Image
             src={image_url}

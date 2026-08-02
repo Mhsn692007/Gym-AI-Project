@@ -123,7 +123,7 @@ export default function Features() {
             );
 
             const wrapperClass =
-              "group p-8 bg-gym-gray rounded-2xl border border-gym-gray-light/50 hover:border-gym-red/50 transition-all duration-300 hover:-translate-y-1";
+              "group relative p-8 bg-gym-gray rounded-2xl border border-gym-white/10 border-t-2 border-t-gym-red/80 shadow-lg shadow-black/30 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-gym-red/20";
 
             return feature.href ? (
               <Link

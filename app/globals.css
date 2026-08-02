@@ -28,4 +28,18 @@ html {
     -ms-overflow-style: none;
     scrollbar-width: none;
   }
+  .animate-message-in {
+    animation: message-in 250ms ease-out;
+  }
+}
+
+@keyframes message-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }

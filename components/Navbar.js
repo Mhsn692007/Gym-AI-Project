@@ -41,9 +41,21 @@ export default function Navbar() {
               </span>
             </Link>
 
+            <nav className="hidden lg:flex items-center gap-1">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="px-3 py-2 text-sm font-medium text-gym-white/70 hover:text-white hover:bg-white/5 rounded-lg transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </nav>
+
             <button
               onClick={() => setIsOpen(true)}
-              className="p-2 text-gym-white/70 hover:text-white"
+              className="lg:hidden p-2 text-gym-white/70 hover:text-white"
               aria-label="Open menu"
             >
               <svg
@@ -65,7 +77,7 @@ export default function Navbar() {
       </nav>
 
       <div
-        className={`fixed top-0 right-0 h-full w-[min(380px,85vw)] z-50 bg-neutral-800/30 backdrop-blur-2xl border-l border-white/10 shadow-2xl rounded-l-2xl transition-transform duration-300 ease-in-out ${
+        className={`lg:hidden fixed top-0 right-0 h-full w-[min(380px,85vw)] z-50 bg-neutral-800/30 backdrop-blur-2xl border-l border-white/10 shadow-2xl rounded-l-2xl transition-transform duration-300 ease-in-out ${
           isOpen
             ? "translate-x-0 pointer-events-auto"
             : "translate-x-full pointer-events-none"

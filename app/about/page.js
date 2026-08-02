@@ -1,3 +1,5 @@
+import PageHero from "@/components/PageHero";
+
 export const metadata = {
   title: "About Us - IronForge Gym",
   description:
@@ -90,24 +92,12 @@ export default function AboutPage() {
 
   return (
     <>
-      <section className="pt-32 pb-20 bg-gym-black">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <span className="px-4 py-2 bg-gym-red/10 border border-gym-red/30 rounded-full text-gym-red text-sm font-medium tracking-wide uppercase">
-              About Us
-            </span>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mt-6 mb-6">
-              BUILT ON <span className="text-gym-red">PASSION</span>
-            </h1>
-            <p className="text-lg text-gym-white/60 leading-relaxed">
-              IronForge Gym was founded with a single mission: to create a
-              world-class fitness environment where anyone can transform their
-              body and mind. With over a decade of experience, we continue to
-              push boundaries and set new standards in the fitness industry.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        title="BUILT ON"
+        highlight="PASSION"
+        subtitle="IronForge Gym was founded with a single mission: to create a world-class fitness environment where anyone can transform their body and mind. With over a decade of experience, we continue to push boundaries and set new standards in the fitness industry."
+        backgroundImage="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=1920&q=80"
+      />
 
       <section className="py-20 bg-gym-dark">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -10,10 +10,10 @@ export default function MembershipCard({
 }) {
   return (
     <div
-      className={`relative p-8 rounded-2xl border transition-all duration-300 hover:-translate-y-1 ${
+      className={`group relative p-8 rounded-2xl border border-t-2 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl ${
         highlighted
-          ? "bg-gym-gray border-gym-red shadow-lg shadow-gym-red/10"
-          : "bg-gym-gray border-gym-gray-light/50 hover:border-gym-red/30"
+          ? "bg-gym-gray border-gym-red/40 border-t-gym-red shadow-gym-red/10 hover:shadow-gym-red/25"
+          : "bg-gym-gray border-gym-white/10 border-t-gym-red/80 shadow-black/30 hover:shadow-gym-red/20"
       }`}
     >
       {highlighted && (

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { supabase } from "@/lib/supabase";
 import TrainerCard from "@/components/TrainerCard";
+import PageHero from "@/components/PageHero";
 
 export default function TrainersPage() {
   const [trainers, setTrainers] = useState([]);
@@ -31,22 +32,12 @@ export default function TrainersPage() {
 
   return (
     <>
-      <section className="pt-32 pb-20 bg-gym-black">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl mx-auto text-center">
-            <span className="px-4 py-2 bg-gym-red/10 border border-gym-red/30 rounded-full text-gym-red text-sm font-medium tracking-wide uppercase">
-              Our Team
-            </span>
-            <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-white mt-6 mb-6">
-              MEET OUR <span className="text-gym-red">TRAINERS</span>
-            </h1>
-            <p className="text-lg text-gym-white/60 leading-relaxed">
-              Our certified professionals bring years of experience and
-              passion to help you reach your fitness goals.
-            </p>
-          </div>
-        </div>
-      </section>
+      <PageHero
+        title="MEET OUR"
+        highlight="TRAINERS"
+        subtitle="Our certified professionals bring years of experience and passion to help you reach your fitness goals."
+        backgroundImage="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=1920&q=80"
+      />
 
       <section className="py-20 bg-gym-dark">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
